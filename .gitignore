@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+*.zip
+# Bitext is public, but keep the full download out of git (the 1,620-row sample is committed)
+data/raw/bitext_full.csv

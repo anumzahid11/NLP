@@ -1,0 +1,15 @@
+# Local environment (Python 3.10–3.12 recommended). Notebooks 05–06 run on Google Colab and install Unsloth themselves.
+pandas>=2.2
+numpy>=1.26
+nltk>=3.9
+gensim>=4.3
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+datasets>=2.20
+top2vec==1.0.36
+torch>=2.2
+transformers>=4.45
+peft>=0.12
+gradio>=4.40
+jupyter
