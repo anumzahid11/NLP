@@ -25,7 +25,7 @@ text preprocessing and EDA → **Word2Vec trained from scratch** (Gensim) → em
 ## Project structure
 
 ```
-nlp-semantic-assistant/
+NLP/
 ├── data/
 │   ├── collect.py              # Step 1: download + sample the dataset
 │   ├── raw/support_docs.csv    # 1,620 documents (search corpus)
@@ -53,8 +53,8 @@ nlp-semantic-assistant/
 **Requirements:** Python 3.10–3.12, git, and a free Google account for Colab (steps 5–6 need a GPU).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nlp-semantic-assistant.git
-cd nlp-semantic-assistant
+git clone https://github.com/YOUR_USERNAME/NLP.git
+cd NLP
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt

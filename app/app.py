@@ -23,8 +23,8 @@ import gradio as gr
 import pandas as pd
 from gensim.models import Word2Vec
 
-from src.prompts import build_messages
-from src.search import Word2VecEmbedder, Word2VecSearch
+from NLP.src.prompts import build_messages
+from NLP.src.search import Word2VecEmbedder, Word2VecSearch
 
 BASE_MODEL = "unsloth/Llama-3.2-1B-Instruct"
 
